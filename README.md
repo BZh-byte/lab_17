@@ -16,10 +16,10 @@
 ## Блок-схемы по ГОСТ 19.701-90
 
 ### Задание 1. Главная функция `main`
-![Блок-схема main задания 1](diagrams/task1_main.png)
+![Блок-схема main задания 1](task1_main.png)
 
 ### Задание 2. Главная функция `main`
-![Блок-схема main задания 2](diagrams/task2_main.png)
+![Блок-схема main задания 2](task2_main.png)
 
 ### Задание 3. Главная функция `main`
-![Блок-схема main задания 3](diagrams/task3_main.png)
+![Блок-схема main задания 3](task3_main.png)
